@@ -1,6 +1,6 @@
-ARG FIVEM_NUM=181
-ARG FIVEM_URL=https://cfx-downloads.akamaized.net/prod/01a24145-4835-7a21-a08a-9422fb277caf/cfx-server_linux_x64.tar.xz
-ARG FIVEM_SHA256=dd7fa554713117a722cb306be8ef1c1d9cf2a05dea9d6216da84c3cf1a28ed1c
+ARG FIVEM_NUM=182
+ARG FIVEM_URL=https://cfx-downloads.akamaized.net/prod/01a241fc-f60a-7d1e-bf9c-09b478267a2c/cfx-server_linux_x64.tar.xz
+ARG FIVEM_SHA256=5a5f0f7fb72bced9016cef497533d8978da940cfb2532217f534f4f1ebac0f4e
 ARG DATA_VER=e265cb251c88260533c847d4a1a2838c7d828a66
 ARG DISABLE_CSHARP_CAS=false
 
